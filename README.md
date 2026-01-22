@@ -58,8 +58,6 @@ This project fulfills the following tasks from the Forage Job Simulation:
 ## 📂 Project Structure
 
 ```
-financial-cybersecurity-forage/
-│
 ├── index.html
 ├── index.css
 └── README.md
